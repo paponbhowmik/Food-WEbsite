@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crave — discover restaurants, explore delicious menus and order your favourite food online.">
+  <title>Your Cart | Crave Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+  <div class="food-loader" aria-label="Loading"><div class="burger-loader"><i class="bun-top"></i><i class="lettuce"></i><i class="cheese"></i><i class="patty"></i><i class="bun-bottom"></i></div><p class="loader-text">Preparing your delicious experience...</p></div>
+  <div class="topbar"></div>
+  <header class="navbar"></header>
+  <main>
+<section class="page-banner"><div><h1>Your Cart</h1><p>Review your delicious choices before checkout.</p><div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Cart</span></div></div></section>
+<section class="section"><div class="container"><div class="cart-layout"><div class="cart-items" id="cartItems"></div><aside><div class="cart-summary"><h3>Order Summary</h3><div class="summary-row"><span>Subtotal</span><strong id="cartSubtotal">৳0</strong></div><div class="summary-row"><span>Delivery fee</span><strong id="cartDelivery">৳0</strong></div><div class="summary-row"><span>Tax (5%)</span><strong id="cartTax">৳0</strong></div><div class="summary-row total"><span>Total</span><strong id="cartTotal">৳0</strong></div><p style="font-size:9px;margin-top:12px">Free delivery on orders over ৳1,000.</p></div>
+<form id="checkoutForm" class="contact-form checkout-section"><h3 style="font:600 17px var(--body);margin-bottom:18px">Delivery & Payment</h3><div class="form-group"><label for="customerName">Full name</label><input class="form-control" id="customerName" name="name" type="text" placeholder="Your full name" minlength="2" required></div><div class="form-group"><label for="customerPhone">Phone number</label><input class="form-control" id="customerPhone" name="phone" type="tel" placeholder="01XXXXXXXXX" pattern="^(\+?8801|01)[3-9][0-9]{8}$" title="Enter a valid Bangladesh mobile number" required></div><div class="form-group"><label for="customerAddress">Delivery address</label><textarea class="form-control" id="customerAddress" name="address" placeholder="House, road, area, city..." minlength="8" required></textarea></div><div class="form-group"><label>Payment method</label><div class="payment-options"><label class="payment-option"><input type="radio" name="payment" value="Cash on Delivery" required><span>Cash on Delivery</span></label><label class="payment-option"><input type="radio" name="payment" value="Card"><span>Card</span></label><label class="payment-option"><input type="radio" name="payment" value="Mobile Banking"><span>Mobile Banking</span></label></div></div><button class="btn btn-primary btn-full" type="submit">Place Order <i class="fa-solid fa-arrow-right"></i></button></form></aside></div></div></section>
+</main>
+  <footer class="footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

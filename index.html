@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crave — discover restaurants, explore delicious menus and order your favourite food online.">
+  <title>Home | Crave Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+  <div class="food-loader" aria-label="Loading"><div class="burger-loader"><i class="bun-top"></i><i class="lettuce"></i><i class="cheese"></i><i class="patty"></i><i class="bun-bottom"></i></div><p class="loader-text">Preparing your delicious experience...</p></div>
+  <div class="topbar"></div>
+  <header class="navbar"></header>
+  <main>
+<section class="hero"><div class="container hero-grid"><div class="hero-copy reveal"><span class="eyebrow">Fresh · Fast · Delicious</span><h1>Good food.<br>Good mood.<br><span>Delivered.</span></h1><p>Discover the best restaurants around you and enjoy your favourite meals, freshly prepared and delivered right to your door.</p><div class="hero-buttons"><a class="btn btn-primary" href="restaurants.html">Explore Restaurants <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-outline" href="menu.html">View Menu</a></div><div class="hero-stats"><div><strong>4.9/5</strong><span>Customer rating</span></div><div><strong>30 min</strong><span>Average delivery</span></div><div><strong>48+</strong><span>Delicious dishes</span></div></div></div><div class="hero-visual"><img class="hero-main" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900" alt="Delicious gourmet burger"><img class="floating-food one" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300" alt="Pizza"><img class="floating-food two" src="https://images.unsplash.com/photo-1563379091339-03246963d96c?w=300" alt="Biryani"><img class="floating-food three" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300" alt="Chocolate cake"></div></div></section>
+<section class="section"><div class="container"><div class="section-heading"><span class="eyebrow">Explore by taste</span><h2>What's on your mind?</h2><p>From comfort food to sweet treats, find something you'll love.</p></div><div class="category-grid" id="homeCategories"></div></div></section>
+<section class="section" style="background:var(--soft)"><div class="container"><div class="section-heading"><span class="eyebrow">Customer favourites</span><h2>Popular dishes</h2><p>Handpicked favourites that keep everyone coming back for more.</p></div><div class="food-grid" id="popularFoods"></div><div class="center" style="margin-top:32px"><a class="btn btn-outline" href="menu.html">Explore Full Menu <i class="fa-solid fa-arrow-right"></i></a></div></div></section>
+<section class="section"><div class="container"><div class="section-heading"><span class="eyebrow">Find your favourite</span><h2>Featured restaurants</h2><p>Great kitchens, fresh ingredients and memorable flavours.</p></div><div class="restaurant-grid" id="featuredRestaurants"></div><div class="center" style="margin-top:32px"><a class="btn btn-primary" href="restaurants.html">See All Restaurants</a></div></div></section>
+<section class="section-sm" id="how-it-works"><div class="container"><div class="section-heading"><span class="eyebrow">Simple as 1, 2, 3</span><h2>How it works</h2><p>Your next favourite meal is only a few clicks away.</p></div><div class="steps-grid"><div class="step-card reveal"><div class="step-icon"><i class="fa-solid fa-store"></i></div><h3>Choose a restaurant</h3><p>Browse restaurants and discover a menu that makes you hungry.</p></div><div class="step-card reveal"><div class="step-icon"><i class="fa-solid fa-basket-shopping"></i></div><h3>Pick your food</h3><p>Add delicious dishes to your cart and review your order.</p></div><div class="step-card reveal"><div class="step-icon"><i class="fa-solid fa-motorcycle"></i></div><h3>Enjoy your delivery</h3><p>Place your order and get ready for a delicious experience.</p></div></div></div></section>
+<section class="section"><div class="container"><div class="offer-banner"><div><span class="eyebrow">A little something for you</span><h2>Make today extra delicious.</h2><p>Explore a world of flavours and find your next favourite meal.</p><a href="menu.html" class="btn btn-white">Order Something Good</a></div><div class="offer-emoji" aria-hidden="true">🍕</div></div></div></section>
+<section class="section testimonial-section"><div class="container"><div class="section-heading"><span class="eyebrow">Kind words</span><h2>What our customers say</h2></div><div class="testimonial-slider" id="testimonialContent"></div><div class="slider-controls"><button id="testimonialPrev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button><button id="testimonialNext" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button></div></div></section>
+<section class="section-sm"><div class="container counter-grid"><div class="counter-item"><i class="fa-solid fa-bag-shopping"></i><strong class="counter-number" data-count="12500">0</strong><span>Orders served</span></div><div class="counter-item"><i class="fa-solid fa-face-smile"></i><strong class="counter-number" data-count="8500">0</strong><span>Happy customers</span></div><div class="counter-item"><i class="fa-solid fa-store"></i><strong class="counter-number" data-count="6">0</strong><span>Partner restaurants</span></div><div class="counter-item"><i class="fa-solid fa-utensils"></i><strong class="counter-number" data-count="48">0</strong><span>Menu favourites</span></div></div></section>
+<section class="newsletter"><div class="container newsletter-inner"><span class="eyebrow">Stay in the loop</span><h2>Good things are cooking.</h2><p>Subscribe for food inspiration, updates and special announcements.</p><form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Enter your email address" aria-label="Email address" required><button class="btn btn-primary" type="submit">Subscribe</button></form></div></section>
+</main>
+  <footer class="footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
